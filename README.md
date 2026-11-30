@@ -34,3 +34,7 @@ bash obter_sessao.sh 2      # troca 2 pelo número da sessão
 python -m morabeza.resumo data/vendas_amostra.csv
 ```
 Repositório de [Alberto Cabral]
+
+Formando:Alberto Cabral
+Ilha preferida Santiago
+
